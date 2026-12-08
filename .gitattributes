@@ -1,0 +1,10 @@
+# keep site/ files byte-exact (photos, fonts, hashed names)
+* -text
+# language stats (repo-polish)
+*.html linguist-language=TypeScript
+*.htm linguist-language=TypeScript
+site/index.html linguist-language=HTML
+*.css linguist-generated=false linguist-vendored=false
+*.js linguist-generated=false linguist-vendored=false
+*.mjs linguist-generated=false linguist-vendored=false
+# end language stats

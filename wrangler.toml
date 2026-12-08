@@ -1,0 +1,12 @@
+# Cloudflare Workers (static assets only, no Worker script). `npx wrangler deploy` runs the build first ([build]),
+# then uploads dist/. Build variables: SHOPIFY_STORE_DOMAIN, SHOPIFY_STOREFRONT_TOKEN (Settings → Build → Variables).
+name = "scoop"
+compatibility_date = "2026-11-01"
+
+[build]
+command = "node scripts/build.mjs"
+
+[assets]
+directory = "./dist"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
